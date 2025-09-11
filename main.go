@@ -17,7 +17,7 @@ const sendPath = "/api/send"
 
 func main() {
 	// Redis 連線設定
-	conn := asynq.RedisClientOpt{Addr: "localhost:6373"}
+	conn := asynq.RedisClientOpt{Addr: "localhost:6377"}
 
 	// 建立 asynqmon handler
 	h := asynqmon.New(asynqmon.Options{
