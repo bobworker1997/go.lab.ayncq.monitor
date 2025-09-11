@@ -1,16 +1,11 @@
 ### Post Send Message Data
-# curl --location 'http://localhost:2332/api/send'
-#--header 'Content-Type: application/json'
-#--data '{
-#    "Name": "Hi",
-#    "DelaySec": 0
-#}'
+# curl --location 'http://localhost:2332/api/send' --header 'Content-Type: application/json' --data '{"Name": "Hi","DelaySec": 10}'
 POST http://localhost:2332/api/send
 Content-Type: application/json
 
 {
   "Name": "Hi",
-  "DelaySec": 0
+  "DelaySec": 10
 }
 
 ###
